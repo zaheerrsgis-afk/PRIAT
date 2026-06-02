@@ -1,0 +1,11 @@
+{
+  "records": 411,
+  "heis": 218,
+  "water_courses": 193,
+  "mapped": 411,
+  "field_teams": 4,
+  "districts_clean": 36,
+  "tehsils": 152,
+  "scan_available": 411,
+  "coordinate_rule": "HEIS = Coordinates Centre only; Water Course = Coordinates"
+}
